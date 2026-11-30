@@ -23,7 +23,7 @@ Open to remote opportunities across India and in-office roles in Hyderabad, Indi
 ### **Principal Technical Writer**  
 *Oracle, India   | Jan 2004 - Oct 2024*
 
-- Created comprehensive documentation, UI content, and release notes for product rollouts.
+- Created user documentation and release notes for product rollouts.
 - Developed training content for instructor-led and online learning.
 - Collaborated with product managers to ensure content accuracy.
 
