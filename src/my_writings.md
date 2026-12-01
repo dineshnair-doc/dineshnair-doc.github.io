@@ -14,3 +14,5 @@ Explore how I simplify technical topics like Flask, REST APIs, and PostgreSQL in
 - 📌 [AI-Driven User Guide Chatbot](mytechdocs/doc27/Gemini_GuideBot.md)
 
 Explore more of my technical content in the [tutorials](mytechdocs/index.md) section.
+
+▶️ [See my work sample](https://dineshnair-doc.github.io/more-docs/classics-book-picker-api-reference/)
