@@ -4,4 +4,4 @@ I'm Dinesh, a technical writer who enjoys transforming complex technical informa
 
 ▶️ [See my tutorials](mytechdocs/index.md)
 
-▶️ [See my work sample](https://dineshnair-doc.github.io/more-docs/classics-book-picker-api-reference/)
+▶️ [See my latest work sample](https://dineshnair-doc.github.io/more-docs/classics-book-picker-api-reference/)
