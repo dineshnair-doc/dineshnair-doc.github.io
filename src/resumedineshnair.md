@@ -56,7 +56,7 @@ I write hands-on, example-driven tutorials that walk readers through building, r
 
 **API documentation:** REST APIs, API reference documentation, Swagger (OpenAPI), Postman, curl, JSON, Flask-RESTx, FastAPI
 
-**Technical background:** Python, Flask, FastAPI, PostgreSQL, SQL, Gemini API
+**Technical background:** Python, Flask, FastAPI, PostgreSQL, SQL
 
 ---
 
