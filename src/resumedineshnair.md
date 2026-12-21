@@ -55,9 +55,9 @@ I write hands-on, example-driven tutorials that walk readers through building, r
 
 **Enterprise authoring tools (used at Oracle):** DITA, Oxygen XML Author, Confluence
 
-**API documentation:** REST APIs, API reference documentation, Swagger (OpenAPI), Redoc, Scalar, Postman, curl, JSON, Flask-RESTx, FastAPI
+**API documentation:** REST APIs, API reference documentation, Swagger, Redoc, Scalar, Postman, curl, JSON
 
-**Technical background:** Python, Flask, FastAPI, PostgreSQL, SQL
+**Familiar with (from writing tutorials):** Python, Flask, FastAPI, PostgreSQL, SQL
 
 ---
 
